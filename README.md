@@ -1,4 +1,4 @@
-# QUANTUM & AI Security Lab — 연구실 홈페이지
+# Something Lab — 연구실 홈페이지
 
 한성대학교 융합보안학과 장경배 교수 연구실 홈페이지입니다.
 빌드 도구 없는 순수 정적 사이트(HTML + CSS + 바닐라 JS)라서, GitHub 에 푸시하면 GitHub Pages 가 그대로 배포합니다.
